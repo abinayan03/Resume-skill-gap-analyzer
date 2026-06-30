@@ -17,7 +17,7 @@ import Header from "./components/Header";
 import FileUpload from "./components/FileUpload";
 import Dashboard from "./components/Dashboard";
 
-const BACKEND_URL = "http://127.0.0.1:8000";
+const BACKEND_URL = import.meta.env.VITE_BACKEND_URL || "http://127.0.0.1:8000";
 
 const LOADING_PHASES = [
   {
