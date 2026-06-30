@@ -1,0 +1,9 @@
+{
+  "Programming": ["Python", "Java", "JavaScript", "R"],
+  "Data Analysis": ["Excel", "SQL", "Power BI", "Tableau", "Pandas", "NumPy"],
+  "Machine Learning": ["Scikit-learn", "TensorFlow", "PyTorch", "Machine Learning", "Deep Learning"],
+  "Data Engineering": ["ETL", "Data Pipeline", "Apache Spark", "Airflow", "MongoDB", "MySQL", "PostgreSQL"],
+  "Web Development": ["React", "Node.js", "Express.js", "HTML", "CSS", "Tailwind CSS"],
+  "Cloud/DevOps": ["AWS", "Azure", "Docker", "Git", "GitHub", "Linux"],
+  "Soft Skills": ["Communication", "Problem Solving", "Teamwork", "Leadership"]
+}

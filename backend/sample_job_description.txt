@@ -1,0 +1,20 @@
+Position: Full Stack Software Engineer (Python & React Focus)
+
+Job Overview:
+We are looking for a high-performing Full Stack Software Engineer to join our core product team. You will be responsible for developing beautiful user interfaces and robust, scalable backend APIs. The ideal candidate enjoys collaborating in a fast-paced environment and solving complex engineering challenges.
+
+Key Responsibilities:
+- Build and maintain responsive web interfaces using React, HTML, CSS, and Tailwind CSS.
+- Develop, optimize, and scale backend RESTful APIs using Python and FastAPI (or Node.js/Express.js).
+- Design and manage relational databases using SQL and PostgreSQL.
+- Build, test, and containerize microservices using Docker, Git, and GitHub.
+- Deploy and monitor cloud applications in an AWS environment.
+- Collaborate on system design, conduct code reviews, and work closely with product managers.
+
+Requirements:
+- Strong programming fundamentals in Python and JavaScript.
+- Practical experience with modern frontend libraries, specifically React.
+- Solid understanding of database design, SQL querying, and ETL processes.
+- Familiarity with CI/CD, Docker containerization, and AWS services.
+- Exceptional Problem Solving capabilities and strong written/verbal Communication.
+- A collaborative mindset with a focus on Teamwork and subtle Leadership characteristics.

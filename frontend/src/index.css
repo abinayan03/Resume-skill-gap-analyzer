@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background: #09090b;
+  }
+
+  body {
+    @apply min-h-screen bg-canvasBg text-textPrimary antialiased selection:bg-primaryBlue/30;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading tracking-tight;
+  }
+
+  button,
+  textarea,
+  input {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .saas-card {
+    @apply rounded-2xl border border-panelBorder bg-panelBg/95 shadow-xl shadow-black/20 transition-all duration-200;
+    background-image:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.025), rgba(255, 255, 255, 0)),
+      linear-gradient(135deg, rgba(37, 99, 235, 0.035), transparent 42%);
+  }
+
+  .saas-card-interactive {
+    @apply saas-card hover:-translate-y-0.5 hover:border-zinc-700/80 hover:bg-zinc-900;
+  }
+}
+
+@layer utilities {
+  .bg-app-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent 78%);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
